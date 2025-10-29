@@ -38,7 +38,6 @@ int main() {
         
         int valread = read(sock, buffer, BUFFER_SIZE);
         if (valread > 0) {
-            printf("%s\n", buffer);
             if(strcmp(buffer, "quit") == 0){
                 break;
             }
